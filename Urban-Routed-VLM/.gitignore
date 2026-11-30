@@ -1,0 +1,9 @@
+__pycache__/
+*.pyc
+outputs_c1/
+outputs_c2/
+checkpoints/
+*.safetensors
+*.pt
+*.zip
+.ipynb_checkpoints/

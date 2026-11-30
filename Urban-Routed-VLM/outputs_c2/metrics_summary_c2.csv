@@ -1,0 +1,2 @@
+Combination,Router_Acc,BLEU_1,BLEU_4,ROUGE_L,METEOR,CIDEr,RemoteCLIPScore
+C2 (RemoteCLIP + Qwen2-VL-2B LoRA),51.0,92.94,88.32,93.03,93.56,800.82,19.86

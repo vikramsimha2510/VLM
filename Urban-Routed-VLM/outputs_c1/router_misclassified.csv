@@ -1,0 +1,4 @@
+image_path,file_name,domain,fine_class,stratify_key,caption,clip_pred_domain,clip_confidence,router_correct
+/content/workspace/VLM-main/DATASETS/Normal_Urban/cafe_03.jpg,cafe_03.jpg,Normal_Urban,cafe,Normal_Urban_cafe,Street-level urban view: normal.,Satellite,0.8977392315864563,False
+/content/workspace/VLM-main/DATASETS/Normal_Urban/house_01.jpg,house_01.jpg,Normal_Urban,house,Normal_Urban_house,Street-level urban view: normal.,Satellite,0.5778616070747375,False
+/content/workspace/VLM-main/DATASETS/Normal_Urban/road_01.jpg,road_01.jpg,Normal_Urban,road,Normal_Urban_road,Street-level urban view: normal.,Satellite,0.9428824186325073,False
