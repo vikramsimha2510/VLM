@@ -1,0 +1,17 @@
+query,model,P@5,R@10,AP
+a parking lot with cars or a gas station,CLIP,0.6,0.8,0.7569230769230769
+a parking lot with cars or a gas station,RemoteCLIP,0.4,0.6,0.5647619047619047
+a road or street with traffic,CLIP,0.6,0.5,0.478937728937729
+a road or street with traffic,RemoteCLIP,0.4,0.3,0.3930812324929972
+a tall office building or skyscraper,CLIP,0.8,1.0,0.8766666666666666
+a tall office building or skyscraper,RemoteCLIP,0.6,0.8,0.7267857142857143
+a house in a residential area,CLIP,0.8,1.0,0.885
+a house in a residential area,RemoteCLIP,0.6,0.8,0.7833333333333333
+a supermarket or grocery store with food,CLIP,0.8,1.0,0.9266666666666665
+a supermarket or grocery store with food,RemoteCLIP,1.0,1.0,1.0
+a cafe or restaurant with people,CLIP,0.4,0.6,0.5822222222222222
+a cafe or restaurant with people,RemoteCLIP,0.4,0.8,0.36757575757575756
+a city street with buildings,CLIP,0.2,0.5,0.4460378072220178
+a city street with buildings,RemoteCLIP,0.6,0.5,0.4601925326135853
+fresh fruit and vegetables for sale,CLIP,0.8,1.0,0.9428571428571428
+fresh fruit and vegetables for sale,RemoteCLIP,0.6,1.0,0.8761904761904761
