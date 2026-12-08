@@ -1,6 +1,16 @@
-# NITPY: normal and satellite image captioning, matching and retrieval
+# NITPY: urban image captioning with grounding and hallucination checking
 
-A pipeline that decides whether an image is a normal (street-level) photo or a satellite image, captions it with a suitable model, scores image-text matches, tags satellite land use, and builds hierarchical (paragraph, sentence, keyword) descriptions for satellite images. **All models are pretrained and used as released; nothing was trained or fine-tuned.**
+NITPY takes an urban image, decides whether it is a **normal** (street-level) photo or a **satellite** image, captions it with a suitable model, tags satellite land use, supports text-to-image search, and (V5) **checks the caption against the image**: it finds the objects and relations the caption claims, looks for them with Grounding DINO, asks a Qwen3-VL judge to review the caption, and returns a refined caption. **All models are pretrained and used as released; nothing was trained or fine-tuned.**
+
+> **Status:** V4 results are complete (below). V5 has been run end to end on Colab with the real models on a 45-image pilot, but the **manual labels are not filled in yet**, so V5's grounding precision, judge accuracy and hallucination reduction are **not measured**. Nothing here claims that V5 reduces hallucination.
+
+## Versions
+
+| Notebook | What it adds |
+|---|---|
+| `NITPY_clean_v2.ipynb`, `NITPY_clean_v3.ipynb` | Earlier versions, kept for reproducibility. |
+| `NITPY_clean_v4.ipynb` | Router, captions, RemoteCLIP tags and search, Qwen2-VL hierarchy, stricter keywords (C2b), DINO keyword check (C2c), training-free hallucination mitigation (C5, C5b). |
+| `NITPY_clean_v5.ipynb` | Section E: object and relation extraction, Grounding DINO grounding, Qwen3-VL judge, caption refinement, evaluation tools, V4 vs V5 table. V3 and V4 are unchanged. |
 
 ## Pipeline
 
@@ -11,6 +21,12 @@ flowchart TD
   B -->|satellite| E[RSICD-BLIP + BLIP captions]
   E --> F[RemoteCLIP: land-use tags, matching, text search]
   E --> G[Qwen2-VL-2B: paragraph, sentences, keywords]
+  C --> H[V5: object, attribute and relation extraction]
+  G --> H
+  H --> I[Grounding DINO: boxes per object class]
+  I --> J[Qwen3-VL judge: image + caption + detector evidence, strict JSON]
+  J --> K[Refinement: remove / soften / keep]
+  K --> L[Final structured output + evaluation]
 ```
 
 ## Models
@@ -21,8 +37,12 @@ flowchart TD
 | Normal captions | Salesforce/blip-image-captioning-base and -large |
 | Satellite captions | Gurveer05/blip-image-captioning-base-rscid-finetuned (third-party BLIP-base fine-tuned on RSICD) |
 | Satellite tags, matching, search | RemoteCLIP ViT-B/32 (chendelong/RemoteCLIP) |
-| Hierarchical description | Qwen/Qwen2-VL-2B-Instruct |
+| Hierarchical description (V4) | Qwen/Qwen2-VL-2B-Instruct |
+| Object grounding (V5) | IDEA-Research/grounding-dino-base (tiny is used in the V4 keyword check C2c) |
+| Hallucination judge (V5) | Qwen/Qwen3-VL-4B-Instruct (fp16, 15 GB GPU); Qwen3-VL-2B-Instruct in 4-bit for a 4 GB GPU. Plain Qwen3 text models cannot see images and are not used. |
 | Caption agreement | sentence-transformers/all-MiniLM-L6-v2 |
+
+Check each model card for its license before reuse.
 
 ## Dataset (100 images)
 
@@ -31,17 +51,26 @@ flowchart TD
 
 ## Repository layout
 
-- `NITPY_clean_v2.ipynb`: the main notebook (A setup, B one image, C experiments, D results and demo).
+- `NITPY_clean_v2.ipynb` to `NITPY_clean_v5.ipynb`: notebooks (A setup, B one image, C experiments, D results and demo, E V5).
 - `dataset.py`, `normal.py`: dataset builders. `run.py`: early router baseline.
-- `DATASETS/`: images and labels. `outputs/`: result tables and figures.
+- `DATASETS/`: images and labels. `outputs/`: figures. `v4 outputs/` and the CSVs in the root: V4 result tables. `v5 outputs/` (created by running E8): V5 result files.
 
 ## How to run
 
-1. Open `NITPY_clean_v2.ipynb` in Colab (T4 GPU) or Kaggle. Do **not** use "Run all".
-2. Run A1 to A6 once, then C1 (all 100 images), C2 (all 70 satellite images) and C3. C1 and C2 save progress and resume after a disconnect.
-3. Run the D cells for metrics, figures and the Gradio demo (D7). Models need about 5 GB of GPU memory without Qwen and 8 to 9 GB with it.
+### V4 (Colab T4 or Kaggle)
+1. Open `NITPY_clean_v4.ipynb`. Do **not** use "Run all".
+2. Run A1 to A6 once, then C1 (all 100 images), C2 (all 70 satellite images) and C3. C1 and C2 save progress and resume after a disconnect. Models need about 5 GB of GPU memory without Qwen and 8 to 9 GB with it.
+3. Run the D cells for metrics, figures and the demo (D7).
 
-## Results (100 images)
+### V5 (Colab T4/L4 or similar, about 15 GB GPU for the 4B judge)
+1. Open `NITPY_clean_v5.ipynb` in a **fresh session**. Run **A0** (pins `transformers==4.57.3`, `huggingface-hub==0.36.2`, `datasets==4.8.5`, plus `accelerate` and `bitsandbytes`), then **restart the runtime**. pip prints dependency-conflict warnings about gradio, diffusers and gcsfs; they are harmless because V5 does not use them. Do not rerun A0 after the restart.
+2. Run **A1, A2, A2b, A3, A5**. Skip A4 and A6: V5 reads the cached V4 captions (`c1_results_v1.jsonl`, `c2_hierarchy_v1.jsonl` in the cache folder, or the V4 CSVs in `v4 outputs/`).
+3. Cheap first test: in E0 set `E_DEFINE_ONLY = True`, run E0 to E4 and E4t, then E4b on one image. When it works, set it back to `False`.
+4. Full run: E0, E1, E2 (Grounding DINO), E3 (Qwen3-VL judge), E4, E4t, E5. Then label with E5a and E5b, rerun E5, then E5c, E6, E7, E8.
+5. Use a fresh session so the GPU-memory numbers are not polluted by models still loaded from V4.
+6. Local RTX 3050 (4 GB): E0 picks Qwen3-VL-2B in 4-bit automatically (needs `bitsandbytes`); if memory still fails use `grounding-dino-tiny`, `DINO_TILES = False` and `JUDGE_MAX_SIDE = 512`.
+
+## Results: V4 baseline (100 images)
 
 All numbers come from the result CSVs in this repository. The dataset is small, so treat them as indicative.
 
@@ -149,18 +178,57 @@ The Qwen paragraph retrieves better than short captions or keywords alone; an un
 
 `building_03` is an architect's rendering (not a photo), `cafe_02` is a close-up of a coffee machine, and `supermarket_04` is an indoor buffet, so the router was unsure on all three.
 
+## Results: V5 pilot (45 images, Colab, real models)
+
+Grounding DINO base (score threshold 0.30, zoomed tiles) and Qwen3-VL-4B-Instruct (fp16, deterministic decoding). Sample: 25 satellite and 20 normal images spread over all dataset classes. The checked caption is the Qwen2-VL paragraph (satellite) or the BLIP-large caption (normal). **No manual labels yet.**
+
+| Measurement | Value |
+|---|---|
+| Object classes extracted from captions | 132 (97 satellite, 35 normal) |
+| Grounded by Grounding DINO (score >= 0.30) | 124 (93.9%) |
+| Unverified (no box; **not** the same as hallucinated) | 8 (6.1%) |
+| Relations found / supported / inconsistent / unverifiable | 16 / 13 / 0 / 3 |
+| Judge JSON valid on the first or second attempt | 45 of 45 |
+| Captions flagged by the judge (its opinion, not ground truth) | 9 of 45 (20%): satellite 28%, normal 10% |
+| Captions changed by refinement | 9 |
+| Image-text score, original vs refined (similarity, not truth) | 0.2720 vs 0.2724 |
+| Satellite retrieval, original vs refined (25 queries, 70 images): R@1 / R@5 / MRR | 0.200 / 0.480 / 0.333 vs 0.200 / 0.520 / 0.339 |
+| Time per image: detector / judge | 5.8 s / 15.2 s |
+| Judge GPU memory (4B fp16) | about 10.4 GB peak |
+
+Not measured yet (needs the manual label files from E5): grounding precision and recall, judge precision, recall and F1, hallucination rate before and after refinement, relation-check accuracy.
+
+### What the pilot shows, and what it does not
+
+- **"94% grounded" depends on a low threshold.** Grounded ratio by box-score threshold (normal / satellite): 0.30: 0.94 / 0.94, 0.40: 0.89 / 0.72, 0.50: 0.63 / 0.39, 0.60: 0.31 / 0.18. Grounding DINO often boxes a phrase even when it is absent, so a box is weak evidence until precision is measured with labels.
+- **The detector and the judge barely agree.** Over 110 sentences that mention an object, Cohen's kappa is -0.09 and only 1 sentence was flagged by both. The rule "remove only if both flag" therefore almost never fires; most changes come from the judge alone ("Possibly, ...").
+- **Real detector misses exist.** In `intersection_06` the object "road" has no box although the image is a road intersection. Seven captions have a detector-unverified object that the judge considers visible.
+- **A possibly wrong edit.** In `denseresidential_06` a sentence about trees was removed (detector and judge both flagged it) although trees appear to be visible, and three other sentences were softened. This needs a manual label to settle.
+- **The relation check never contradicted a relation** (0 inconsistent), so its power is untested.
+- **GPU numbers from the first Colab run are polluted** because the V4 models were still loaded; the current notebook stores the memory already on the GPU and reports the memory each module adds.
+
+### Additional V4 results (Colab)
+
+- **Stricter keywords (C2b):** as search queries, `strict` keywords (4.03 per image) reach R@1 0.114 and MRR 0.262, against 0.086 and 0.232 for all raw keywords (7.39 per image); keyword hit 0.986 vs 1.0.
+- **DINO keyword check (C2c, tiny model):** the share of paragraph keywords found is 0.477 (raw), 0.516 (median-verified), 0.518 (strict). A miss is inconclusive on satellite images.
+- **Training-free mitigation (C5):** Qwen self-verification removed about 1% of sentences (4.09 to 4.04 per paragraph), so it does not help. A tag-grounded prompt lowered paragraph retrieval R@1 from 0.214 to 0.157. The blind manual hallucination check (C5b) has not been filled in.
+
 ## Limitations
 
-- Small dataset (100 images); wide uncertainty on every comparison.
+- Small dataset (100 images; 45 for the V5 pilot); wide uncertainty on every comparison.
 - RSICD-BLIP is a third-party checkpoint.
 - Keyword hit is a rough lexical check; search relevance classes were chosen by hand.
 - Similarity scores measure image-text alignment, not truth. Qwen paragraphs can contain invented details, and keyword verification removes few of them.
+- V5 object extraction is rule based and only knows a vocabulary of 30 classes; relations are checked by box geometry only, and large land-cover boxes make "adjacent" trivially true.
+- Grounding DINO was trained on ordinary photos: a missing box is not proof of absence, and a box at a low score is weak evidence.
+- The judge is a 2B to 4B model; its confidence is not ground truth, and its agreement with the detector is currently near chance.
 - Hierarchy fusion is an untrained average; no adapter, cross-attention or learned fusion was implemented.
 - Retrieval by own caption is an instance-level test among visually similar images, so absolute R@1 is low.
 
 ## TODO before submission
 
-- [ ] Run D4b with verified reference captions and add BLEU, ROUGE-L, CIDEr here.
-- [ ] Run D5 (hallucination check on 10 paragraphs) and add the rate here.
-- [ ] Run C3b (search over the 30 normal images) and add the table here.
-- [ ] Add a screenshot of the Gradio demo (D7).
+- [ ] Fill the three V5 manual label files (E5a to E5b) and rerun E5, E6: grounding precision and recall, judge F1, hallucination rate before and after, each with 95% intervals.
+- [ ] Rerun E2 and E3 in a fresh session for clean GPU-memory numbers.
+- [ ] Try `SOFTEN_JUDGE_ONLY = False` and a stricter `DINO_THR` and compare in E5c.
+- [ ] Run D4b with verified reference captions (BLEU, ROUGE-L, CIDEr) and D5 (hallucination check) and add them here.
+- [ ] Add a screenshot of the demo (D7) and commit `v5 outputs/` (E8).
