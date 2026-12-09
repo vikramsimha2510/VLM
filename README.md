@@ -10,7 +10,7 @@ NITPY takes an urban image, decides whether it is a **normal** (street-level) ph
 |---|---|
 | `NITPY_clean_v2.ipynb`, `NITPY_clean_v3.ipynb` | Earlier versions, kept for reproducibility. |
 | `NITPY_clean_v4.ipynb` | Router, captions, RemoteCLIP tags and search, Qwen2-VL hierarchy, stricter keywords (C2b), DINO keyword check (C2c), training-free hallucination mitigation (C5, C5b). |
-| `NITPY_clean_v5.ipynb` | Section E: object and relation extraction, Grounding DINO grounding, Qwen3-VL judge, caption refinement, evaluation tools, V4 vs V5 table. V3 and V4 are unchanged. |
+| `NITPY_clean_v5.ipynb` | Section E: object and relation extraction, Grounding DINO grounding, Qwen3-VL judge, caption refinement, evaluation tools, V4 vs V5 table. Section F: LoRA dual adapters (trained part). V3 and V4 are unchanged. |
 
 ## Pipeline
 
@@ -209,9 +209,19 @@ Not measured yet (needs the manual label files from E5): grounding precision and
 
 ### Additional V4 results (Colab)
 
-- **Stricter keywords (C2b):** as search queries, `strict` keywords (4.03 per image) reach R@1 0.114 and MRR 0.262, against 0.086 and 0.232 for all raw keywords (7.39 per image); keyword hit 0.986 vs 1.0.
-- **DINO keyword check (C2c, tiny model):** the share of paragraph keywords found is 0.477 (raw), 0.516 (median-verified), 0.518 (strict). A miss is inconclusive on satellite images.
+- **Stricter keywords (C2b, rerun with the fixed code):** as search queries, `strict` keywords (4.03 per image, no empty lists) reach R@1 0.143, R@5 0.471 and MRR 0.293, against R@1 0.086, R@5 0.357 and MRR 0.232 for all raw keywords (7.39 per image); same-class precision@5 0.70 vs 0.48; keyword hit 1.0 for all three. With 70 queries these differences are small (R@1 is 10 vs 6 images), so call them indicative.
+- **DINO keyword check (C2c, tiny model, whole-word matching, boxes saved):** the share of paragraph keywords found is 0.477 (raw), 0.516 (median-verified), 0.553 (strict). The boxes are saved in `dino_keyword_boxes.json`: 227 boxes in 69 images, mean score 0.39 and only 10% at 0.50 or higher, mostly for car, house and tree. A miss is inconclusive on satellite images.
 - **Training-free mitigation (C5):** Qwen self-verification removed about 1% of sentences (4.09 to 4.04 per paragraph), so it does not help. A tag-grounded prompt lowered paragraph retrieval R@1 from 0.214 to 0.157. The blind manual hallucination check (C5b) has not been filled in.
+
+## V5 section F: LoRA dual adapters (code written, not yet run)
+
+One frozen **BLIP-base** plus **two small LoRA adapters**: a satellite adapter trained on RSICD captions (`arampacha/rsicd`) and a normal adapter trained on Flickr8k captions (`jxie/flickr8k`). The CLIP router from V4 switches the adapter per image. LoRA (r = 16, alpha = 32) is applied only to the text decoder's attention layers; the base model is never changed.
+
+- **Question:** do captions from the adapters contain fewer statements that are not in the image than captions from plain BLIP-base, on the 100 test images that are never used for training?
+- **Safeguards:** training images that are near-copies of a test image (CLIP cosine >= 0.97) are removed (F2); the validation loss before and after training is printed (F3); caption length is reported next to every metric, because shorter captions have fewer chances to be wrong (F4).
+- **Evaluation:** match score, keyword hit, caption length and satellite retrieval with 95% bootstrap intervals (F4); the V5 checker on 30 images for both caption sets (F5, the judge's opinion only); and a **blind manual check** of 30 images, 60 captions in random order (F6), which is the real answer.
+- **Run:** after A0 (now installs `peft`) and A1, A2, A2b, A3, A5, run F0, F0t, then a quick test with `SMOKE = True` (F1 to F4), then the real run. Training takes about 5 to 15 minutes per adapter on a T4.
+- **Honest notes:** RSICD-BLIP, used in V4, is already a BLIP-base fine-tuned on RSICD by someone else, so the satellite adapter repeats that idea; the new parts are the dual-adapter design with routing and the evaluation. Flickr8k shows mostly people and animals while the normal test images are street scenes, so the normal adapter may not help. No result from this section exists yet; do not report any until F4 and F6 have been run.
 
 ## Limitations
 
@@ -222,11 +232,12 @@ Not measured yet (needs the manual label files from E5): grounding precision and
 - V5 object extraction is rule based and only knows a vocabulary of 30 classes; relations are checked by box geometry only, and large land-cover boxes make "adjacent" trivially true.
 - Grounding DINO was trained on ordinary photos: a missing box is not proof of absence, and a box at a low score is weak evidence.
 - The judge is a 2B to 4B model; its confidence is not ground truth, and its agreement with the detector is currently near chance.
-- Hierarchy fusion is an untrained average; no adapter, cross-attention or learned fusion was implemented.
+- Hierarchy fusion is an untrained average. The LoRA adapters (section F) are trained only for BLIP-base captioning; they do not change the hierarchy fusion, the detector or the judge.
 - Retrieval by own caption is an instance-level test among visually similar images, so absolute R@1 is low.
 
 ## TODO before submission
 
+- [ ] Run section F: `SMOKE = True` first, then F1 to F4, then the blind check F6 (and F5 if time allows); add the numbers here.
 - [ ] Fill the three V5 manual label files (E5a to E5b) and rerun E5, E6: grounding precision and recall, judge F1, hallucination rate before and after, each with 95% intervals.
 - [ ] Rerun E2 and E3 in a fresh session for clean GPU-memory numbers.
 - [ ] Try `SOFTEN_JUDGE_ONLY = False` and a stricter `DINO_THR` and compare in E5c.
