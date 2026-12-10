@@ -1,0 +1,8 @@
+captioner,branch,n,match score,keyword hit,avg words
+BLIP-base (adapters off),normal,27,0.2747,0.852,9.2
+BLIP-base (adapters off),satellite,70,0.2723,0.771,8.8
+LoRA dual adapters,normal,27,0.2834,0.852,10.5
+LoRA dual adapters,satellite,70,0.2679,0.871,9.9
+BLIP-large (V4),normal,27,0.2805,0.815,13.3
+BLIP-large (V4),satellite,70,0.2772,0.829,13.1
+"RSICD-BLIP (V4, satellite only)",satellite,70,0.2699,0.957,15.8

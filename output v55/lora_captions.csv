@@ -1,0 +1,98 @@
+image,category,true_type,branch,caption_base,caption_lora
+building_01.jpg,building,normal,normal,the sky is cloudy,a large building with a red roof on a cloudy day
+building_02.jpg,building,normal,normal,a red bus driving down a street next to tall buildings,a red bus is driving down the street in front of a tall building
+building_04.jpg,building,normal,normal,a brick building with a sidewalk in front of it,a yellow brick building with a sidewalk leading to the front door
+building_05.jpg,building,normal,normal,a view of a city with tall buildings,an image of a city with tall buildings in the background
+cafe_01.jpg,cafe,normal,normal,a woman sitting in a restaurant reading a book,a woman is reading a book in a restaurant
+cafe_03.jpg,cafe,normal,normal,a man sitting at a table with a plate of food,a boy in a yellow shirt is sitting at a table with a plate of food in front of him
+cafe_04.jpg,cafe,normal,normal,a group of people sitting at tables on a deck,a group of people sitting at tables and chairs on a deck
+cafe_05.jpg,cafe,normal,normal,a group of people standing around a food truck,a group of people standing around a food truck
+cars_01.jpg,cars,normal,normal,a red truck parked in front of a gas station,a red truck is parked in front of a gas station
+cars_02.jpg,cars,normal,normal,a black car parked in a parking lot,a black car parked in a parking lot
+cars_03.jpg,cars,normal,normal,a gas station with a gas pump and a man walking by,a man in a black suit is walking past a gas station
+cars_04.jpg,cars,normal,normal,a street scene with buildings and a traffic light,a black and white building on the corner of a street
+cars_05.jpg,cars,normal,normal,a truck parked in a parking lot next to a building,a delivery truck is parked in a parking lot
+house_01.jpg,house,normal,normal,a row of houses in a residential area,a row of houses in a residential area
+house_02.jpg,house,normal,normal,an artist ' s rendering of a home in the woods,an artist ' s rendering of a house on a hill
+house_03.jpg,house,normal,normal,an old brick building,an old brick building is seen through a narrow alley
+house_04.jpg,house,normal,normal,a car parked in front of an apartment building,a car is parked in front of an apartment building
+house_05.jpg,house,normal,normal,a black and white photo of a small house,an old white house with a black door and windows
+road_01.jpg,road,normal,normal,a red road closed sign sitting on the side of a road,a road closed ahead sign on the side of the road
+road_02.jpg,road,normal,normal,a woman riding a bike down a street,two women riding a bike on a city street
+road_03.jpg,road,normal,normal,flowers and a cross on the side of the road,flowers and a cross on the side of the road
+road_04.jpg,road,normal,normal,a wall with graffiti on it in the middle of a street,a graffiti wall with colorful graffiti writing on it
+road_05.jpg,road,normal,normal,a group of motor scoots parked on the side of a street,a line of motor scooters waiting at a crosswalk
+supermarket_01.jpg,supermarket,normal,normal,a store with a lot of fruit,a man standing in front of a fruit stand
+supermarket_02.jpg,supermarket,normal,normal,a produce stand filled with lots of fresh vegetables,a man is shopping in a produce - and vegetable section of a grocery
+supermarket_03.jpg,supermarket,normal,normal,a hospital room filled with lots of stuff,a hospital room filled with medical equipment
+supermarket_05.jpg,supermarket,normal,normal,a collage of photos of a farmers market,a collage of pictures of a farmers market
+buildings_01.jpg,buildings,satellite,satellite,an aerial view of a parking lot with cars parked in the parking lot,many cars are parked in a parking lot near a parking lot
+buildings_02.jpg,buildings,satellite,satellite,an aerial view of houses in the suburbs of los,many buildings and some green trees are located in a commercial area
+buildings_03.jpg,buildings,satellite,satellite,an aerial view of a large building in the middle of a city,many buildings and some green trees are located in a commercial area
+buildings_04.jpg,buildings,satellite,satellite,an aerial view of a small town,many buildings and some green trees are in an industrial area
+buildings_05.jpg,buildings,satellite,satellite,an aerial view of a city with many buildings,many buildings are located in a commercial area
+buildings_06.jpg,buildings,satellite,satellite,an aerial view of a city with many buildings,many buildings are located in a commercial area
+buildings_07.jpg,buildings,satellite,satellite,an aerial view of a building in a city,many buildings are located in a commercial area
+buildings_08.jpg,buildings,satellite,satellite,an aerial view of houses in the suburbs of los,many white buildings and some green trees are in a residential area
+buildings_09.jpg,buildings,satellite,satellite,an aerial view of the site of the explosion,many buildings and cars are in a commercial area
+buildings_10.jpg,buildings,satellite,satellite,an aerial view of a building with broken windows,many pieces of white and gray buildings are located in a square
+denseresidential_01.jpg,denseresidential,satellite,satellite,a street in a residential area with lots of houses,many buildings and some green trees are in a residential area
+denseresidential_02.jpg,denseresidential,satellite,satellite,an aerial view of houses in a neighborhood,many green trees are in a dense residential area
+denseresidential_03.jpg,denseresidential,satellite,satellite,an aerial view of houses in a residential area,many houses are located in a dense residential area
+denseresidential_04.jpg,denseresidential,satellite,satellite,an aerial view of a row of houses,many gray houses are located in a residential area
+denseresidential_05.jpg,denseresidential,satellite,satellite,an aerial view of houses in a neighborhood,many green trees are in a residential area
+denseresidential_06.jpg,denseresidential,satellite,satellite,an aerial view of a city with houses,many green buildings and trees are located in a dense residential area
+denseresidential_07.jpg,denseresidential,satellite,satellite,an aerial view of houses in the suburbs,many buildings and green trees are in a dense residential area
+denseresidential_08.jpg,denseresidential,satellite,satellite,an aerial view of a residential area,many buildings and green trees are located in a dense residential area
+denseresidential_09.jpg,denseresidential,satellite,satellite,an aerial view of a city with many buildings,many cars are in a dense residential area
+denseresidential_10.jpg,denseresidential,satellite,satellite,an aerial view of a large building in the middle of a city,many buildings are located in a commercial area
+forest_01.jpg,forest,satellite,satellite,a close up view of the surface of a granite floor,many green trees are in a dense forest
+forest_02.jpg,forest,satellite,satellite,a close up view of the surface of a field,many green trees are in a piece of forest
+forest_03.jpg,forest,satellite,satellite,an aerial view of the home of former president barack obama,many green trees are in a dense residential area
+forest_04.jpg,forest,satellite,satellite,an aerial view of a forest,many green trees are in a dense forest
+forest_05.jpg,forest,satellite,satellite,aerial view of a forest,many green trees are in a dense forest
+forest_06.jpg,forest,satellite,satellite,an aerial view of a wooded area,many green trees are in a dense forest
+forest_07.jpg,forest,satellite,satellite,aerial view of a road with trees in the background,many green trees are in a piece of forest
+forest_08.jpg,forest,satellite,satellite,aerial view of a forest,many green trees are in a dense forest
+forest_09.jpg,forest,satellite,satellite,a black granite floor with some green leaves,some green plants are growing on the ground
+forest_10.jpg,forest,satellite,satellite,an aerial view of a forest,many green trees are in a dense forest
+freeway_01.jpg,freeway,satellite,satellite,an aerial view of a highway in the desert,many green trees are around a road in a desert
+freeway_02.jpg,freeway,satellite,satellite,an aerial view of a highway with cars driving on it,many cars are on a highway near some green trees
+freeway_03.jpg,freeway,satellite,satellite,an overhead view of a highway with cars on it,many cars are on a bridge over a highway
+freeway_04.jpg,freeway,satellite,satellite,an aerial view of a highway with cars on it,many cars are on both sides of the road
+freeway_05.jpg,freeway,satellite,satellite,an aerial view of a highway in the desert,many green trees are on both sides of the road
+freeway_06.jpg,freeway,satellite,satellite,an aerial view of a highway with cars on it,many cars are on a highway near some green trees
+freeway_07.jpg,freeway,satellite,satellite,an aerial view of the runway at the airport,many planes are on the runway
+freeway_08.jpg,freeway,satellite,satellite,an aerial view of a highway with cars driving on it,many cars are on a highway near some green trees
+freeway_09.jpg,freeway,satellite,satellite,an aerial view of a highway with cars on it,many cars are on both sides of a highway
+freeway_10.jpg,freeway,satellite,satellite,an aerial view of a highway with cars driving on it,many cars are on a highway near some green trees
+golfcourse_01.jpg,golfcourse,satellite,satellite,an aerial view of a golf course,many green trees are in a piece of green park
+golfcourse_02.jpg,golfcourse,satellite,satellite,an aerial view of a golf course,many green trees are in a piece of green meadow
+golfcourse_03.jpg,golfcourse,satellite,satellite,an aerial view of a golf course,many green trees are around a piece of green meadow
+golfcourse_04.jpg,golfcourse,satellite,satellite,an aerial view of a golf course,many green trees are around a piece of golf course
+golfcourse_05.jpg,golfcourse,satellite,satellite,an aerial view of a golf course,many green trees are around a piece of golf course
+golfcourse_06.jpg,golfcourse,satellite,satellite,an aerial view of a golf course,many green trees are around a piece of white golf course
+golfcourse_07.jpg,golfcourse,satellite,satellite,an aerial view of a golf course,many green trees are around a piece of white golf course
+golfcourse_08.jpg,golfcourse,satellite,satellite,an aerial view of a golf course,many green trees are around a piece of green pond
+golfcourse_09.jpg,golfcourse,satellite,satellite,an aerial view of a beach and the ocean,many pieces of green trees are in a piece of bare land
+golfcourse_10.jpg,golfcourse,satellite,satellite,an aerial view of a golf course,many green trees are in a dense forest
+intersection_01.jpg,intersection,satellite,satellite,an aerial view of an intersection in the city,many cars are on two sides of the road
+intersection_02.jpg,intersection,satellite,satellite,an aerial view of the intersection of a street,many buildings and green trees are located in a dense residential area
+intersection_03.jpg,intersection,satellite,satellite,an aerial view of the intersection of a street and houses,many green buildings and trees are located in a dense residential area
+intersection_04.jpg,intersection,satellite,satellite,an aerial view of a street in a residential area,many buildings and some green trees are in a dense residential area
+intersection_05.jpg,intersection,satellite,satellite,an aerial view of a city with many buildings,many buildings and some green trees are in a commercial area
+intersection_06.jpg,intersection,satellite,satellite,an aerial view of the intersection of a road and a small town,many cars are parked on a road near some buildings
+intersection_07.jpg,intersection,satellite,satellite,an aerial view of a neighborhood,many buildings and some green trees are in a dense residential area
+intersection_08.jpg,intersection,satellite,satellite,an aerial view of the intersection of a street and a parking lot,many cars are parked in a parking lot near many green trees
+intersection_09.jpg,intersection,satellite,satellite,an aerial view of the intersection of a street and a parking lot,many cars are parked on both sides of a road
+intersection_10.jpg,intersection,satellite,satellite,an aerial view of a small town,many buildings and green trees are located in a dense residential area
+mediumresidential_01.jpg,mediumresidential,satellite,satellite,an aerial view of houses in a neighborhood,many green trees are in a dense residential area
+mediumresidential_02.jpg,mediumresidential,satellite,satellite,an aerial view of a neighborhood in the city of detroit,many buildings and trees are located in a dense residential area
+mediumresidential_03.jpg,mediumresidential,satellite,satellite,an aerial view of a neighborhood,many buildings and trees are located in a dense residential area
+mediumresidential_04.jpg,mediumresidential,satellite,satellite,an aerial view of houses in the suburbs,many green trees are in a dense residential area
+mediumresidential_05.jpg,mediumresidential,satellite,satellite,an aerial view of houses in a residential area,many green buildings and trees are located in a residential area
+mediumresidential_06.jpg,mediumresidential,satellite,satellite,an aerial view of houses in a neighborhood,many green trees are in a residential area
+mediumresidential_07.jpg,mediumresidential,satellite,satellite,an aerial view of houses in a residential area,many green buildings and trees are located in a dense residential area
+mediumresidential_08.jpg,mediumresidential,satellite,satellite,an aerial view of a neighborhood,many green trees are in a dense residential area
+mediumresidential_09.jpg,mediumresidential,satellite,satellite,an aerial view of a street in a small town,many buildings and some green trees are located in a commercial area
+mediumresidential_10.jpg,mediumresidential,satellite,satellite,an aerial view of a neighborhood,many green trees are in a residential area

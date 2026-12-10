@@ -1,0 +1,8 @@
+,0
+images,100.0
+accuracy,0.97
+precision (satellite),0.959
+recall (satellite),1.0
+F1 (satellite),0.979
+recall (normal),0.9
+ROC-AUC,1.0

@@ -1,0 +1,11 @@
+Metric,Existing V4,Proposed V5,Note
+"Caption quality: image-text score of the checked caption (similarity, not truth)",0.272,0.2723,"same images, same scorer"
+Grounding performance (precision / recall vs manual labels),"0.477 of paragraph keywords found (C2c, grounding-dino-tiny, other protocol)",NOT MEASURED,V4 number is a different protocol: do not compare directly
+Grounded object ratio,NOT MEASURED (V4 saved no boxes),0.939,unverified is not hallucinated
+Hallucination rate (manual),NOT MEASURED,NOT MEASURED,needs your labels in v5_manual_captions.csv
+Hallucination detection F1 (judge vs manual),no judge in V4,NOT MEASURED,
+Object verification,keyword check by RemoteCLIP only,124/132 classes grounded by Grounding DINO,automatic
+Spatial relationship accuracy,no relation module in V4,NOT MEASURED,16 relations found; geometry check only
+"Retrieval R@1 (satellite, refined vs original text)",0.2,0.16,V5 text is the refined caption
+Processing time per image (added by V5),V4 end-to-end not recorded,7.58 s DINO + 15.58 s judge,"measured on this machine, GPU type matters"
+GPU memory (GB),NOT MEASURED (C1 prints it at runtime only),DINO +1.789 | judge +9.062 (added by the module),peak minus models already on the GPU; raw peaks are in v5_automatic_metrics.csv

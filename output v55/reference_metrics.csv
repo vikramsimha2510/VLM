@@ -1,0 +1,6 @@
+true_type,model,n,BLEU-1,BLEU-4,ROUGE-L,CIDEr,MiniLM sim to reference
+normal,BLIP-base,10,0.181,0.057,0.298,0.522,0.583
+normal,BLIP-large,10,0.288,0.09,0.285,0.823,0.628
+satellite,BLIP-base,10,0.167,0.0,0.199,0.343,0.466
+satellite,BLIP-large,10,0.307,0.075,0.252,0.794,0.502
+satellite,RSICD-BLIP,10,0.271,0.0,0.233,0.63,0.554

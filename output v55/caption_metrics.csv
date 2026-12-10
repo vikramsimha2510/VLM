@@ -1,0 +1,6 @@
+true_type,model,n,clip_match,remoteclip_match,keyword_hit,seconds,win_rate (RemoteCLIP match)
+normal,BLIP-base,27,0.275,0.277,0.852,0.28,0.481
+normal,BLIP-large,27,0.28,0.283,0.815,0.391,0.519
+satellite,BLIP-base,70,0.306,0.272,0.771,0.292,0.229
+satellite,BLIP-large,70,0.304,0.277,0.829,0.391,0.386
+satellite,RSICD-BLIP,70,0.273,0.27,0.957,0.663,0.386

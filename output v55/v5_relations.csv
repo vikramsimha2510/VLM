@@ -1,0 +1,17 @@
+subj,rel,obj,sentence_idx,text,geometry,image
+car,inside,road,1,on the,unverifiable,intersection_06.jpg
+car,in_front_of,building,2,parked in front of the,unverifiable,buildings_03.jpg
+car,inside,road,1,on the,supported,freeway_06.jpg
+car,adjacent,road,2,parked along the,supported,denseresidential_06.jpg
+car,inside,road,2,on the,supported,mediumresidential_09.jpg
+building,surrounded_by,parking lot,1,and is surrounded by a,supported,buildings_09.jpg
+car,inside,road,1,", traveling on the",supported,freeway_02.jpg
+car,inside,road,1,visible on the,supported,intersection_04.jpg
+building,adjacent,road,2,on either side of the,supported,intersection_04.jpg
+building,surrounded_by,grass,1,and are surrounded by green,supported,mediumresidential_07.jpg
+car,inside,road,1,parked on the,supported,buildings_02.jpg
+sign,adjacent,road,0,on the side of the,supported,road_01.jpg
+building,inside,forest,0,in the,supported,house_02.jpg
+table,inside,shop,0,in a,supported,cafe_01.jpg
+fruit and vegetables,inside,shop,0,on display in a grocery,supported,supermarket_02.jpg
+car,inside,shop,0,in a,unverifiable,cafe_05.jpg

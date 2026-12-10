@@ -1,0 +1,75 @@
+{
+  "python": "3.13.18",
+  "gpu": "Tesla T4",
+  "repo_commit": "d549d21",
+  "packages": {
+    "torch": "2.14.1+cu130",
+    "transformers": "4.57.3",
+    "open_clip_torch": "4.3.0",
+    "sentence-transformers": "5.7.0",
+    "scikit-learn": "1.6.1",
+    "pandas": "2.2.3",
+    "numpy": "2.4.6",
+    "pycocoevalcap": "1.2",
+    "gradio": "6.33.0"
+  },
+  "models": {
+    "router_and_normal_matching": "OpenAI CLIP ViT-B-32-quickgelu (open_clip, pretrained=openai)",
+    "normal_captioners": [
+      "Salesforce/blip-image-captioning-base",
+      "Salesforce/blip-image-captioning-large"
+    ],
+    "satellite_captioner": "Gurveer05/blip-image-captioning-base-rscid-finetuned",
+    "remoteclip": "chendelong/RemoteCLIP, RemoteCLIP-ViT-B-32.pt",
+    "hierarchy_mllm": "Qwen/Qwen2-VL-2B-Instruct",
+    "caption_agreement": "sentence-transformers/all-MiniLM-L6-v2"
+  },
+  "settings": {
+    "seeds": {
+      "sample_paths": 42,
+      "reference_sample": 7,
+      "hallucination_sample": 1,
+      "bootstrap": 0
+    },
+    "blip_generation": {
+      "max_new_tokens": 40,
+      "num_beams": 3
+    },
+    "qwen_generation": {
+      "max_new_tokens": 150,
+      "do_sample": false
+    },
+    "router_prompts": {
+      "normal": [
+        "a photo taken from the ground level",
+        "a street-level photograph of a city",
+        "a close-up photo of a shop, car or building",
+        "a normal everyday photograph"
+      ],
+      "satellite": [
+        "a satellite image",
+        "an aerial view from above",
+        "a remote sensing image of a city",
+        "a top-down overhead view of buildings and roads"
+      ]
+    },
+    "landuse_tags": [
+      "dense residential area",
+      "medium density residential area",
+      "buildings",
+      "commercial buildings",
+      "industrial area",
+      "freeway or highway",
+      "road intersection",
+      "forest or trees",
+      "golf course or open green space",
+      "farmland",
+      "water"
+    ],
+    "qwen_prompt": "Describe this satellite image in 3 to 4 sentences. Mention only what is clearly visible. Do not mention buildings, roads, water or any other feature unless you can actually see it. If the image shows only vegetation or bare ground, say so."
+  },
+  "dataset": {
+    "normal_images": 30,
+    "satellite_images": 70
+  }
+}

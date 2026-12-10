@@ -1,0 +1,4 @@
+variant,avg #keywords,empty lists,keyword hit,R@1,R@5,MRR,P@5 same class
+raw,7.39,0,1.0,0.086,0.357,0.232,0.477
+median-verified,6.4,0,1.0,0.071,0.443,0.248,0.569
+strict,4.03,0,1.0,0.143,0.471,0.293,0.7

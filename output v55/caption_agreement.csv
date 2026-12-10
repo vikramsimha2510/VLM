@@ -1,0 +1,5 @@
+type,model pair,MiniLM cosine agreement
+normal,BLIP-base vs BLIP-large,0.652
+satellite,BLIP-base vs BLIP-large,0.765
+satellite,BLIP-base vs RSICD-BLIP,0.38
+satellite,BLIP-large vs RSICD-BLIP,0.433

@@ -1,0 +1,7 @@
+comparison,metric,mean diff,95% CI,clearly different
+satellite: RSICD-BLIP minus BLIP-large,remoteclip_match,-0.0073,"[-0.0173, 0.0022]",False
+satellite: RSICD-BLIP minus BLIP-large,clip_match,-0.0315,"[-0.0387, -0.0244]",True
+satellite: RSICD-BLIP minus BLIP-large,keyword_hit,0.1286,"[0.0286, 0.2286]",True
+normal: BLIP-large minus BLIP-base,remoteclip_match,0.0054,"[-0.0029, 0.0139]",False
+normal: BLIP-large minus BLIP-base,clip_match,0.0057,"[-0.0035, 0.0158]",False
+normal: BLIP-large minus BLIP-base,keyword_hit,-0.037,"[-0.1852, 0.1111]",False

@@ -1,0 +1,40 @@
+{
+ "notebook": "NITPY_clean_v5",
+ "images": 45,
+ "sample_seed": 7,
+ "n_satellite": 25,
+ "n_normal": 20,
+ "caption_source": {
+  "satellite": "paragraph",
+  "normal": "BLIP-large"
+ },
+ "grounding_dino": {
+  "model": "IDEA-Research/grounding-dino-base",
+  "score_threshold": 0.3,
+  "tiles": true,
+  "nms_iou": 0.5
+ },
+ "judge": {
+  "model": "Qwen/Qwen3-VL-4B-Instruct",
+  "mode": "fp16",
+  "do_sample": false,
+  "max_new_tokens": 700,
+  "max_image_side": 768,
+  "uses_dino_evidence": true,
+  "prompt_sha1": "5f65bfc8d3"
+ },
+ "refinement": {
+  "mode": "deterministic",
+  "qualify_prefix": "Possibly, "
+ },
+ "versions": {
+  "torch": "2.14.1+cu130",
+  "transformers": "4.57.3",
+  "open_clip_torch": "4.3.0",
+  "bitsandbytes": "0.50.2",
+  "numpy": "2.4.6",
+  "pandas": "2.2.3"
+ },
+ "python": "3.13.18",
+ "gpu": "Tesla T4"
+}

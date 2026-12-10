@@ -1,0 +1,11 @@
+,precision,recall,f1-score,support
+buildings,0.909,1.0,0.952,10.0
+dense residential area,0.471,0.8,0.593,10.0
+forest or trees,1.0,1.0,1.0,10.0
+freeway or highway,1.0,1.0,1.0,10.0
+golf course or open green space,1.0,1.0,1.0,10.0
+medium density residential area,1.0,0.1,0.182,10.0
+road intersection,0.909,1.0,0.952,10.0
+accuracy,0.843,0.843,0.843,0.843
+macro avg,0.898,0.843,0.811,70.0
+weighted avg,0.898,0.843,0.811,70.0

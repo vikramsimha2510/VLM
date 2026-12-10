@@ -1,0 +1,33 @@
+,value
+images,45.0
+grounded_object_ratio,0.939
+"ungrounded_claim_ratio (unverified, NOT proven hallucinated)",0.061
+grounded_object_ratio@0.30 (saved boxes only),0.939
+grounded_object_ratio@0.40 (saved boxes only),0.765
+grounded_object_ratio@0.50 (saved boxes only),0.455
+relations_found,16.0
+relations_supported,13.0
+relations_inconsistent,0.0
+relations_unverifiable,3.0
+judge_valid_json_rate,1.0
+"judge_flagged_caption_rate (judge opinion, not ground truth)",0.244
+captions_changed_by_refinement,11.0
+mean_word_retention,1.011
+mean_text_cosine_original_vs_refined (first 77 CLIP tokens),0.996
+"image_text_score_original (CLIP/RemoteCLIP, similarity not truth)",0.272
+image_text_score_refined,0.2723
+new_objects_added_by_judge_correction,2.0
+mean_dino_seconds_per_image,7.58
+mean_judge_seconds_per_image,15.58
+"peak_gpu_gb_dino (raw, includes models already loaded)",10.09
+"peak_gpu_gb_judge (raw, includes models already loaded)",10.378
+resident_before_gb_dino,8.301
+resident_before_gb_judge,1.316
+gpu_added_gb_dino (peak minus resident before load),1.789
+gpu_added_gb_judge (peak minus resident before load),9.062
+"retrieval_original_R@1 (n=25 queries, gallery 70)",0.2
+"retrieval_original_R@5 (n=25 queries, gallery 70)",0.48
+"retrieval_original_MRR (n=25 queries, gallery 70)",0.333
+"retrieval_refined_R@1 (n=25 queries, gallery 70)",0.16
+"retrieval_refined_R@5 (n=25 queries, gallery 70)",0.52
+"retrieval_refined_MRR (n=25 queries, gallery 70)",0.319

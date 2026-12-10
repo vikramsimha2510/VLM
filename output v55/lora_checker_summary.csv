@@ -1,0 +1,3 @@
+captions,images,judge flagged,objects claimed,unverified objects,unverified ratio,avg words,judge failures
+BLIP-base (adapters off),30,0.133,40,0,0.0,9.1,0
+LoRA dual adapters,30,0.2,48,1,0.021,10.4,0
