@@ -1,180 +1,180 @@
 image_id,object_id,object,count,location,confidence,evidence_id,verified
-forest_01,forest_01_o1,tree canopy,1,center,0.93,EV_forest_01_o1,FALSE
-forest_01,forest_01_o2,forest patch,1,center-left,0.82,EV_forest_01_o2,FALSE
-forest_02,forest_02_o1,tree canopy,1,center,0.81,EV_forest_02_o1,FALSE
-forest_02,forest_02_o2,forest patch,1,center-left,0.89,EV_forest_02_o2,FALSE
-forest_03,forest_03_o1,tree canopy,1,center,0.88,EV_forest_03_o1,FALSE
-forest_03,forest_03_o2,forest patch,2,top-left,0.93,EV_forest_03_o2,FALSE
-forest_03,forest_03_o3,river,1,top-right,0.85,EV_forest_03_o3,FALSE
-forest_04,forest_04_o1,tree canopy,1,center,0.82,EV_forest_04_o1,FALSE
-forest_04,forest_04_o2,forest patch,2,top-center,0.86,EV_forest_04_o2,FALSE
-forest_04,forest_04_o3,dirt road,1,bottom-center,0.84,EV_forest_04_o3,FALSE
-forest_05,forest_05_o1,tree canopy,1,center,0.97,EV_forest_05_o1,FALSE
-forest_05,forest_05_o2,forest patch,2,top-center,0.89,EV_forest_05_o2,FALSE
-forest_05,forest_05_o3,dirt road,1,bottom-center,0.83,EV_forest_05_o3,FALSE
-forest_06,forest_06_o1,tree canopy,1,center,0.93,EV_forest_06_o1,FALSE
-forest_06,forest_06_o2,forest patch,1,center-left,0.95,EV_forest_06_o2,FALSE
-forest_06,forest_06_o3,dirt road,1,center-right,0.88,EV_forest_06_o3,FALSE
-forest_06,forest_06_o4,river,1,bottom-left,0.86,EV_forest_06_o4,FALSE
-forest_07,forest_07_o1,tree canopy,1,center,0.92,EV_forest_07_o1,FALSE
-forest_07,forest_07_o2,forest patch,3,top-center,0.9,EV_forest_07_o2,FALSE
-forest_08,forest_08_o1,tree canopy,1,center,0.86,EV_forest_08_o1,FALSE
-forest_08,forest_08_o2,forest patch,3,bottom-right,0.84,EV_forest_08_o2,FALSE
-forest_08,forest_08_o3,dirt road,1,center-left,0.84,EV_forest_08_o3,FALSE
-forest_09,forest_09_o1,tree canopy,1,center,0.85,EV_forest_09_o1,FALSE
-forest_09,forest_09_o2,forest patch,1,center-right,0.84,EV_forest_09_o2,FALSE
-forest_09,forest_09_o3,dirt road,1,center-right,0.95,EV_forest_09_o3,FALSE
-forest_09,forest_09_o4,river,1,bottom-left,0.85,EV_forest_09_o4,FALSE
-forest_10,forest_10_o1,tree canopy,1,center,0.93,EV_forest_10_o1,FALSE
-forest_10,forest_10_o2,forest patch,2,bottom-left,0.86,EV_forest_10_o2,FALSE
-forest_10,forest_10_o3,river,1,bottom-left,0.93,EV_forest_10_o3,FALSE
-golfcourse_01,golfcourse_01_o1,fairway,1,center,0.91,EV_golfcourse_01_o1,FALSE
-golfcourse_01,golfcourse_01_o2,sand bunker,4,top-center,0.87,EV_golfcourse_01_o2,FALSE
-golfcourse_01,golfcourse_01_o3,tree cluster,4,bottom-right,0.84,EV_golfcourse_01_o3,FALSE
-golfcourse_02,golfcourse_02_o1,fairway,2,center-right,0.86,EV_golfcourse_02_o1,FALSE
-golfcourse_02,golfcourse_02_o2,sand bunker,3,bottom-left,0.83,EV_golfcourse_02_o2,FALSE
-golfcourse_02,golfcourse_02_o3,tree cluster,1,center,0.97,EV_golfcourse_02_o3,FALSE
-golfcourse_03,golfcourse_03_o1,fairway,2,center-right,0.89,EV_golfcourse_03_o1,FALSE
-golfcourse_03,golfcourse_03_o2,sand bunker,2,top-right,0.86,EV_golfcourse_03_o2,FALSE
-golfcourse_03,golfcourse_03_o3,tree cluster,2,bottom-right,0.96,EV_golfcourse_03_o3,FALSE
-golfcourse_03,golfcourse_03_o4,cart path,1,bottom-center,0.8,EV_golfcourse_03_o4,FALSE
-golfcourse_04,golfcourse_04_o1,fairway,2,center-left,0.84,EV_golfcourse_04_o1,FALSE
-golfcourse_04,golfcourse_04_o2,sand bunker,2,top-center,0.81,EV_golfcourse_04_o2,FALSE
-golfcourse_04,golfcourse_04_o3,tree cluster,4,top-center,0.97,EV_golfcourse_04_o3,FALSE
-golfcourse_05,golfcourse_05_o1,fairway,2,center-right,0.83,EV_golfcourse_05_o1,FALSE
-golfcourse_05,golfcourse_05_o2,sand bunker,4,center-left,0.96,EV_golfcourse_05_o2,FALSE
-golfcourse_05,golfcourse_05_o3,tree cluster,2,center,0.87,EV_golfcourse_05_o3,FALSE
-golfcourse_05,golfcourse_05_o4,pond,1,top-left,0.95,EV_golfcourse_05_o4,FALSE
-golfcourse_05,golfcourse_05_o5,cart path,1,center,0.84,EV_golfcourse_05_o5,FALSE
-golfcourse_06,golfcourse_06_o1,fairway,1,center-left,0.8,EV_golfcourse_06_o1,FALSE
-golfcourse_06,golfcourse_06_o2,sand bunker,2,center-left,0.8,EV_golfcourse_06_o2,FALSE
-golfcourse_06,golfcourse_06_o3,tree cluster,1,center-left,0.81,EV_golfcourse_06_o3,FALSE
-golfcourse_06,golfcourse_06_o4,cart path,1,center,0.89,EV_golfcourse_06_o4,FALSE
-golfcourse_07,golfcourse_07_o1,fairway,2,center-right,0.88,EV_golfcourse_07_o1,FALSE
-golfcourse_07,golfcourse_07_o2,sand bunker,2,bottom-center,0.84,EV_golfcourse_07_o2,FALSE
-golfcourse_07,golfcourse_07_o3,tree cluster,4,bottom-left,0.83,EV_golfcourse_07_o3,FALSE
-golfcourse_07,golfcourse_07_o4,cart path,1,bottom-center,0.87,EV_golfcourse_07_o4,FALSE
-golfcourse_08,golfcourse_08_o1,fairway,2,center-right,0.81,EV_golfcourse_08_o1,FALSE
-golfcourse_08,golfcourse_08_o2,sand bunker,1,top-left,0.87,EV_golfcourse_08_o2,FALSE
-golfcourse_08,golfcourse_08_o3,tree cluster,3,top-center,0.84,EV_golfcourse_08_o3,FALSE
-golfcourse_08,golfcourse_08_o4,cart path,1,center,0.87,EV_golfcourse_08_o4,FALSE
-golfcourse_09,golfcourse_09_o1,fairway,2,center-left,0.84,EV_golfcourse_09_o1,FALSE
-golfcourse_09,golfcourse_09_o2,sand bunker,1,bottom-center,0.94,EV_golfcourse_09_o2,FALSE
-golfcourse_09,golfcourse_09_o3,tree cluster,1,top-left,0.91,EV_golfcourse_09_o3,FALSE
-golfcourse_10,golfcourse_10_o1,fairway,1,center,0.87,EV_golfcourse_10_o1,FALSE
-golfcourse_10,golfcourse_10_o2,sand bunker,4,center-left,0.95,EV_golfcourse_10_o2,FALSE
-golfcourse_10,golfcourse_10_o3,tree cluster,1,top-right,0.86,EV_golfcourse_10_o3,FALSE
-golfcourse_10,golfcourse_10_o4,pond,1,top-left,0.96,EV_golfcourse_10_o4,FALSE
-golfcourse_10,golfcourse_10_o5,cart path,1,bottom-center,0.87,EV_golfcourse_10_o5,FALSE
-urban_image_01,urban_image_01_o1,road,1,bottom-center,0.83,EV_urban_image_01_o1,FALSE
-urban_image_01,urban_image_01_o2,car,2,top-left,0.9,EV_urban_image_01_o2,FALSE
-urban_image_01,urban_image_01_o3,building,5,top-left,0.93,EV_urban_image_01_o3,FALSE
-urban_image_02,urban_image_02_o1,bus,2,bottom-center,0.89,EV_urban_image_02_o1,FALSE
-urban_image_02,urban_image_02_o2,truck,2,top-right,0.81,EV_urban_image_02_o2,FALSE
-urban_image_02,urban_image_02_o3,motorcycle,2,top-center,0.94,EV_urban_image_02_o3,FALSE
-urban_image_02,urban_image_02_o4,car,1,top-center,0.91,EV_urban_image_02_o4,FALSE
-urban_image_02,urban_image_02_o5,road,1,bottom-center,0.82,EV_urban_image_02_o5,FALSE
-urban_image_03,urban_image_03_o1,tree,6,top-left,0.91,EV_urban_image_03_o1,FALSE
-urban_image_03,urban_image_03_o2,potted plant,3,center,0.9,EV_urban_image_03_o2,FALSE
-urban_image_03,urban_image_03_o3,building,2,top-right,0.83,EV_urban_image_03_o3,FALSE
-urban_image_03,urban_image_03_o4,footpath,1,bottom-center,0.85,EV_urban_image_03_o4,FALSE
-urban_image_04,urban_image_04_o1,building,3,top-center,0.85,EV_urban_image_04_o1,FALSE
-urban_image_04,urban_image_04_o2,car,1,top-left,0.88,EV_urban_image_04_o2,FALSE
-urban_image_04,urban_image_04_o3,tree,3,top-center,0.81,EV_urban_image_04_o3,FALSE
-urban_image_04,urban_image_04_o4,road,1,bottom-center,0.82,EV_urban_image_04_o4,FALSE
-urban_image_04,urban_image_04_o5,sidewalk,1,bottom-left,0.95,EV_urban_image_04_o5,FALSE
-urban_image_05,urban_image_05_o1,road,1,center,0.83,EV_urban_image_05_o1,FALSE
-urban_image_05,urban_image_05_o2,car,5,center,0.9,EV_urban_image_05_o2,FALSE
-urban_image_05,urban_image_05_o3,building,5,top-left,0.91,EV_urban_image_05_o3,FALSE
-urban_image_05,urban_image_05_o4,tree,4,center,0.96,EV_urban_image_05_o4,FALSE
-urban_image_06,urban_image_06_o1,road,1,center,0.82,EV_urban_image_06_o1,FALSE
-urban_image_06,urban_image_06_o2,car,1,bottom-right,0.83,EV_urban_image_06_o2,FALSE
-urban_image_06,urban_image_06_o3,building,3,center-right,0.84,EV_urban_image_06_o3,FALSE
-urban_image_06,urban_image_06_o4,tree,2,center-left,0.92,EV_urban_image_06_o4,FALSE
-urban_image_06,urban_image_06_o5,pedestrian,2,center,0.88,EV_urban_image_06_o5,FALSE
-urban_image_07,urban_image_07_o1,motorcycle,2,bottom-left,0.94,EV_urban_image_07_o1,FALSE
-urban_image_07,urban_image_07_o2,car,1,top-left,0.86,EV_urban_image_07_o2,FALSE
-urban_image_07,urban_image_07_o3,road,1,bottom-center,0.83,EV_urban_image_07_o3,FALSE
-urban_image_07,urban_image_07_o4,traffic light,1,top-left,0.9,EV_urban_image_07_o4,FALSE
-urban_image_08,urban_image_08_o1,tree,2,top-center,0.96,EV_urban_image_08_o1,FALSE
-urban_image_08,urban_image_08_o2,potted plant,1,center,0.81,EV_urban_image_08_o2,FALSE
-urban_image_08,urban_image_08_o3,building,2,top-center,0.89,EV_urban_image_08_o3,FALSE
-urban_image_08,urban_image_08_o4,footpath,1,bottom-center,0.81,EV_urban_image_08_o4,FALSE
-urban_image_08,urban_image_08_o5,bench,1,bottom-left,0.95,EV_urban_image_08_o5,FALSE
-urban_image_09,urban_image_09_o1,building,2,top-right,0.84,EV_urban_image_09_o1,FALSE
-urban_image_09,urban_image_09_o2,car,1,center-right,0.93,EV_urban_image_09_o2,FALSE
-urban_image_09,urban_image_09_o3,tree,2,top-right,0.96,EV_urban_image_09_o3,FALSE
-urban_image_09,urban_image_09_o4,road,1,bottom-center,0.97,EV_urban_image_09_o4,FALSE
-urban_image_10,urban_image_10_o1,road,1,bottom-center,0.83,EV_urban_image_10_o1,FALSE
-urban_image_10,urban_image_10_o2,car,3,bottom-left,0.94,EV_urban_image_10_o2,FALSE
-urban_image_10,urban_image_10_o3,building,2,top-right,0.83,EV_urban_image_10_o3,FALSE
-urban_image_10,urban_image_10_o4,pedestrian,3,bottom-left,0.95,EV_urban_image_10_o4,FALSE
-urban_image_11,urban_image_11_o1,road,1,bottom-center,0.94,EV_urban_image_11_o1,FALSE
-urban_image_11,urban_image_11_o2,car,4,center-right,0.85,EV_urban_image_11_o2,FALSE
-urban_image_11,urban_image_11_o3,building,2,top-center,0.8,EV_urban_image_11_o3,FALSE
-urban_image_11,urban_image_11_o4,tree,1,bottom-left,0.86,EV_urban_image_11_o4,FALSE
-urban_image_12,urban_image_12_o1,bus,1,center-right,0.91,EV_urban_image_12_o1,FALSE
-urban_image_12,urban_image_12_o2,truck,1,bottom-right,0.86,EV_urban_image_12_o2,FALSE
-urban_image_12,urban_image_12_o3,car,1,center,0.83,EV_urban_image_12_o3,FALSE
-urban_image_12,urban_image_12_o4,road,1,bottom-center,0.82,EV_urban_image_12_o4,FALSE
-urban_image_12,urban_image_12_o5,traffic light,1,top-left,0.92,EV_urban_image_12_o5,FALSE
-urban_image_13,urban_image_13_o1,tree,4,bottom-left,0.9,EV_urban_image_13_o1,FALSE
-urban_image_13,urban_image_13_o2,building,2,top-center,0.83,EV_urban_image_13_o2,FALSE
-urban_image_13,urban_image_13_o3,bench,2,center-right,0.8,EV_urban_image_13_o3,FALSE
-urban_image_14,urban_image_14_o1,building,2,top-center,0.87,EV_urban_image_14_o1,FALSE
-urban_image_14,urban_image_14_o2,car,3,center-right,0.91,EV_urban_image_14_o2,FALSE
-urban_image_14,urban_image_14_o3,tree,1,center,0.89,EV_urban_image_14_o3,FALSE
-urban_image_14,urban_image_14_o4,road,1,bottom-center,0.87,EV_urban_image_14_o4,FALSE
-urban_image_14,urban_image_14_o5,sidewalk,1,bottom-left,0.83,EV_urban_image_14_o5,FALSE
-urban_image_15,urban_image_15_o1,road,1,bottom-center,0.9,EV_urban_image_15_o1,FALSE
-urban_image_15,urban_image_15_o2,car,3,bottom-left,0.89,EV_urban_image_15_o2,FALSE
-urban_image_15,urban_image_15_o3,building,1,top-right,0.85,EV_urban_image_15_o3,FALSE
-urban_image_15,urban_image_15_o4,tree,3,center-right,0.88,EV_urban_image_15_o4,FALSE
-urban_image_15,urban_image_15_o5,pedestrian,3,center,0.84,EV_urban_image_15_o5,FALSE
-urban_image_16,urban_image_16_o1,road,1,bottom-center,0.91,EV_urban_image_16_o1,FALSE
-urban_image_16,urban_image_16_o2,car,3,bottom-right,0.91,EV_urban_image_16_o2,FALSE
-urban_image_16,urban_image_16_o3,building,5,top-right,0.82,EV_urban_image_16_o3,FALSE
-urban_image_16,urban_image_16_o4,tree,1,center,0.84,EV_urban_image_16_o4,FALSE
-urban_image_16,urban_image_16_o5,pedestrian,1,bottom-left,0.8,EV_urban_image_16_o5,FALSE
-urban_image_17,urban_image_17_o1,truck,1,top-center,0.88,EV_urban_image_17_o1,FALSE
-urban_image_17,urban_image_17_o2,motorcycle,2,center-left,0.92,EV_urban_image_17_o2,FALSE
-urban_image_17,urban_image_17_o3,car,4,bottom-center,0.87,EV_urban_image_17_o3,FALSE
-urban_image_17,urban_image_17_o4,road,1,bottom-center,0.95,EV_urban_image_17_o4,FALSE
-urban_image_18,urban_image_18_o1,tree,5,center-left,0.83,EV_urban_image_18_o1,FALSE
-urban_image_18,urban_image_18_o2,potted plant,3,bottom-left,0.89,EV_urban_image_18_o2,FALSE
-urban_image_18,urban_image_18_o3,building,1,top-right,0.82,EV_urban_image_18_o3,FALSE
-urban_image_18,urban_image_18_o4,footpath,1,center,0.96,EV_urban_image_18_o4,FALSE
-urban_image_18,urban_image_18_o5,bench,1,center-right,0.94,EV_urban_image_18_o5,FALSE
-urban_image_19,urban_image_19_o1,building,4,top-left,0.93,EV_urban_image_19_o1,FALSE
-urban_image_19,urban_image_19_o2,car,4,bottom-center,0.84,EV_urban_image_19_o2,FALSE
-urban_image_19,urban_image_19_o3,tree,1,center,0.93,EV_urban_image_19_o3,FALSE
-urban_image_19,urban_image_19_o4,road,1,bottom-center,0.85,EV_urban_image_19_o4,FALSE
-urban_image_20,urban_image_20_o1,road,1,bottom-center,0.85,EV_urban_image_20_o1,FALSE
-urban_image_20,urban_image_20_o2,car,3,bottom-right,0.81,EV_urban_image_20_o2,FALSE
-urban_image_20,urban_image_20_o3,building,2,top-center,0.87,EV_urban_image_20_o3,FALSE
-urban_image_20,urban_image_20_o4,tree,1,center-left,0.81,EV_urban_image_20_o4,FALSE
-urban_image_20,urban_image_20_o5,pedestrian,3,bottom-right,0.89,EV_urban_image_20_o5,FALSE
-urban_image_21,urban_image_21_o1,road,1,bottom-center,0.84,EV_urban_image_21_o1,FALSE
-urban_image_21,urban_image_21_o2,car,4,bottom-left,0.95,EV_urban_image_21_o2,FALSE
-urban_image_21,urban_image_21_o3,building,5,top-left,0.95,EV_urban_image_21_o3,FALSE
-urban_image_21,urban_image_21_o4,tree,4,bottom-left,0.88,EV_urban_image_21_o4,FALSE
-urban_image_21,urban_image_21_o5,pedestrian,2,bottom-right,0.93,EV_urban_image_21_o5,FALSE
-urban_image_22,urban_image_22_o1,bus,1,bottom-right,0.93,EV_urban_image_22_o1,FALSE
-urban_image_22,urban_image_22_o2,truck,2,center-left,0.88,EV_urban_image_22_o2,FALSE
-urban_image_22,urban_image_22_o3,motorcycle,1,bottom-left,0.88,EV_urban_image_22_o3,FALSE
-urban_image_22,urban_image_22_o4,car,4,center-right,0.91,EV_urban_image_22_o4,FALSE
-urban_image_22,urban_image_22_o5,road,1,bottom-center,0.94,EV_urban_image_22_o5,FALSE
-urban_image_23,urban_image_23_o1,tree,6,bottom-right,0.8,EV_urban_image_23_o1,FALSE
-urban_image_23,urban_image_23_o2,potted plant,3,center,0.9,EV_urban_image_23_o2,FALSE
-urban_image_23,urban_image_23_o3,building,1,top-left,0.91,EV_urban_image_23_o3,FALSE
-urban_image_23,urban_image_23_o4,bench,1,bottom-left,0.81,EV_urban_image_23_o4,FALSE
-urban_image_24,urban_image_24_o1,building,4,top-center,0.84,EV_urban_image_24_o1,FALSE
-urban_image_24,urban_image_24_o2,car,3,center-right,0.93,EV_urban_image_24_o2,FALSE
-urban_image_24,urban_image_24_o3,tree,2,center,0.93,EV_urban_image_24_o3,FALSE
-urban_image_24,urban_image_24_o4,road,1,bottom-center,0.94,EV_urban_image_24_o4,FALSE
-urban_image_24,urban_image_24_o5,sidewalk,1,bottom-left,0.93,EV_urban_image_24_o5,FALSE
-urban_image_25,urban_image_25_o1,road,1,center,0.84,EV_urban_image_25_o1,FALSE
-urban_image_25,urban_image_25_o2,car,1,top-left,0.93,EV_urban_image_25_o2,FALSE
-urban_image_25,urban_image_25_o3,building,2,top-center,0.94,EV_urban_image_25_o3,FALSE
-urban_image_25,urban_image_25_o4,tree,4,top-right,0.84,EV_urban_image_25_o4,FALSE
-urban_image_25,urban_image_25_o5,pedestrian,3,center,0.82,EV_urban_image_25_o5,FALSE
+forest_01,forest_01_o1,tree canopy,1,center,0.93,EV_forest_01_o1,TRUE
+forest_01,forest_01_o2,forest patch,1,center-left,0.82,EV_forest_01_o2,TRUE
+forest_02,forest_02_o1,tree canopy,1,center,0.81,EV_forest_02_o1,TRUE
+forest_02,forest_02_o2,forest patch,1,center-left,0.89,EV_forest_02_o2,TRUE
+forest_03,forest_03_o1,tree canopy,1,center,0.88,EV_forest_03_o1,TRUE
+forest_03,forest_03_o2,forest patch,2,top-left,0.93,EV_forest_03_o2,TRUE
+forest_03,forest_03_o3,river,1,top-right,0.85,EV_forest_03_o3,TRUE
+forest_04,forest_04_o1,tree canopy,1,center,0.82,EV_forest_04_o1,TRUE
+forest_04,forest_04_o2,forest patch,2,top-center,0.86,EV_forest_04_o2,TRUE
+forest_04,forest_04_o3,dirt road,1,bottom-center,0.84,EV_forest_04_o3,TRUE
+forest_05,forest_05_o1,tree canopy,1,center,0.97,EV_forest_05_o1,TRUE
+forest_05,forest_05_o2,forest patch,2,top-center,0.89,EV_forest_05_o2,TRUE
+forest_05,forest_05_o3,dirt road,1,bottom-center,0.83,EV_forest_05_o3,TRUE
+forest_06,forest_06_o1,tree canopy,1,center,0.93,EV_forest_06_o1,TRUE
+forest_06,forest_06_o2,forest patch,1,center-left,0.95,EV_forest_06_o2,TRUE
+forest_06,forest_06_o3,dirt road,1,center-right,0.88,EV_forest_06_o3,TRUE
+forest_06,forest_06_o4,river,1,bottom-left,0.86,EV_forest_06_o4,TRUE
+forest_07,forest_07_o1,tree canopy,1,center,0.92,EV_forest_07_o1,TRUE
+forest_07,forest_07_o2,forest patch,3,top-center,0.9,EV_forest_07_o2,TRUE
+forest_08,forest_08_o1,tree canopy,1,center,0.86,EV_forest_08_o1,TRUE
+forest_08,forest_08_o2,forest patch,3,bottom-right,0.84,EV_forest_08_o2,TRUE
+forest_08,forest_08_o3,dirt road,1,center-left,0.84,EV_forest_08_o3,TRUE
+forest_09,forest_09_o1,tree canopy,1,center,0.85,EV_forest_09_o1,TRUE
+forest_09,forest_09_o2,forest patch,1,center-right,0.84,EV_forest_09_o2,TRUE
+forest_09,forest_09_o3,dirt road,1,center-right,0.95,EV_forest_09_o3,TRUE
+forest_09,forest_09_o4,river,1,bottom-left,0.85,EV_forest_09_o4,TRUE
+forest_10,forest_10_o1,tree canopy,1,center,0.93,EV_forest_10_o1,TRUE
+forest_10,forest_10_o2,forest patch,2,bottom-left,0.86,EV_forest_10_o2,TRUE
+forest_10,forest_10_o3,river,1,bottom-left,0.93,EV_forest_10_o3,TRUE
+golfcourse_01,golfcourse_01_o1,fairway,1,center,0.91,EV_golfcourse_01_o1,TRUE
+golfcourse_01,golfcourse_01_o2,sand bunker,4,top-center,0.87,EV_golfcourse_01_o2,TRUE
+golfcourse_01,golfcourse_01_o3,tree cluster,4,bottom-right,0.84,EV_golfcourse_01_o3,TRUE
+golfcourse_02,golfcourse_02_o1,fairway,2,center-right,0.86,EV_golfcourse_02_o1,TRUE
+golfcourse_02,golfcourse_02_o2,sand bunker,3,bottom-left,0.83,EV_golfcourse_02_o2,TRUE
+golfcourse_02,golfcourse_02_o3,tree cluster,1,center,0.97,EV_golfcourse_02_o3,TRUE
+golfcourse_03,golfcourse_03_o1,fairway,2,center-right,0.89,EV_golfcourse_03_o1,TRUE
+golfcourse_03,golfcourse_03_o2,sand bunker,2,top-right,0.86,EV_golfcourse_03_o2,TRUE
+golfcourse_03,golfcourse_03_o3,tree cluster,2,bottom-right,0.96,EV_golfcourse_03_o3,TRUE
+golfcourse_03,golfcourse_03_o4,cart path,1,bottom-center,0.8,EV_golfcourse_03_o4,TRUE
+golfcourse_04,golfcourse_04_o1,fairway,2,center-left,0.84,EV_golfcourse_04_o1,TRUE
+golfcourse_04,golfcourse_04_o2,sand bunker,2,top-center,0.81,EV_golfcourse_04_o2,TRUE
+golfcourse_04,golfcourse_04_o3,tree cluster,4,top-center,0.97,EV_golfcourse_04_o3,TRUE
+golfcourse_05,golfcourse_05_o1,fairway,2,center-right,0.83,EV_golfcourse_05_o1,TRUE
+golfcourse_05,golfcourse_05_o2,sand bunker,4,center-left,0.96,EV_golfcourse_05_o2,TRUE
+golfcourse_05,golfcourse_05_o3,tree cluster,2,center,0.87,EV_golfcourse_05_o3,TRUE
+golfcourse_05,golfcourse_05_o4,pond,1,top-left,0.95,EV_golfcourse_05_o4,TRUE
+golfcourse_05,golfcourse_05_o5,cart path,1,center,0.84,EV_golfcourse_05_o5,TRUE
+golfcourse_06,golfcourse_06_o1,fairway,1,center-left,0.8,EV_golfcourse_06_o1,TRUE
+golfcourse_06,golfcourse_06_o2,sand bunker,2,center-left,0.8,EV_golfcourse_06_o2,TRUE
+golfcourse_06,golfcourse_06_o3,tree cluster,1,center-left,0.81,EV_golfcourse_06_o3,TRUE
+golfcourse_06,golfcourse_06_o4,cart path,1,center,0.89,EV_golfcourse_06_o4,TRUE
+golfcourse_07,golfcourse_07_o1,fairway,2,center-right,0.88,EV_golfcourse_07_o1,TRUE
+golfcourse_07,golfcourse_07_o2,sand bunker,2,bottom-center,0.84,EV_golfcourse_07_o2,TRUE
+golfcourse_07,golfcourse_07_o3,tree cluster,4,bottom-left,0.83,EV_golfcourse_07_o3,TRUE
+golfcourse_07,golfcourse_07_o4,cart path,1,bottom-center,0.87,EV_golfcourse_07_o4,TRUE
+golfcourse_08,golfcourse_08_o1,fairway,2,center-right,0.81,EV_golfcourse_08_o1,TRUE
+golfcourse_08,golfcourse_08_o2,sand bunker,1,top-left,0.87,EV_golfcourse_08_o2,TRUE
+golfcourse_08,golfcourse_08_o3,tree cluster,3,top-center,0.84,EV_golfcourse_08_o3,TRUE
+golfcourse_08,golfcourse_08_o4,cart path,1,center,0.87,EV_golfcourse_08_o4,TRUE
+golfcourse_09,golfcourse_09_o1,fairway,2,center-left,0.84,EV_golfcourse_09_o1,TRUE
+golfcourse_09,golfcourse_09_o2,sand bunker,1,bottom-center,0.94,EV_golfcourse_09_o2,TRUE
+golfcourse_09,golfcourse_09_o3,tree cluster,1,top-left,0.91,EV_golfcourse_09_o3,TRUE
+golfcourse_10,golfcourse_10_o1,fairway,1,center,0.87,EV_golfcourse_10_o1,TRUE
+golfcourse_10,golfcourse_10_o2,sand bunker,4,center-left,0.95,EV_golfcourse_10_o2,TRUE
+golfcourse_10,golfcourse_10_o3,tree cluster,1,top-right,0.86,EV_golfcourse_10_o3,TRUE
+golfcourse_10,golfcourse_10_o4,pond,1,top-left,0.96,EV_golfcourse_10_o4,TRUE
+golfcourse_10,golfcourse_10_o5,cart path,1,bottom-center,0.87,EV_golfcourse_10_o5,TRUE
+urban_image_01,urban_image_01_o1,road,1,bottom-center,0.83,EV_urban_image_01_o1,TRUE
+urban_image_01,urban_image_01_o2,car,2,top-left,0.9,EV_urban_image_01_o2,TRUE
+urban_image_01,urban_image_01_o3,building,5,top-left,0.93,EV_urban_image_01_o3,TRUE
+urban_image_02,urban_image_02_o1,bus,2,bottom-center,0.89,EV_urban_image_02_o1,TRUE
+urban_image_02,urban_image_02_o2,truck,2,top-right,0.81,EV_urban_image_02_o2,TRUE
+urban_image_02,urban_image_02_o3,motorcycle,2,top-center,0.94,EV_urban_image_02_o3,TRUE
+urban_image_02,urban_image_02_o4,car,1,top-center,0.91,EV_urban_image_02_o4,TRUE
+urban_image_02,urban_image_02_o5,road,1,bottom-center,0.82,EV_urban_image_02_o5,TRUE
+urban_image_03,urban_image_03_o1,tree,6,top-left,0.91,EV_urban_image_03_o1,TRUE
+urban_image_03,urban_image_03_o2,potted plant,3,center,0.9,EV_urban_image_03_o2,TRUE
+urban_image_03,urban_image_03_o3,building,2,top-right,0.83,EV_urban_image_03_o3,TRUE
+urban_image_03,urban_image_03_o4,footpath,1,bottom-center,0.85,EV_urban_image_03_o4,TRUE
+urban_image_04,urban_image_04_o1,building,3,top-center,0.85,EV_urban_image_04_o1,TRUE
+urban_image_04,urban_image_04_o2,car,1,top-left,0.88,EV_urban_image_04_o2,TRUE
+urban_image_04,urban_image_04_o3,tree,3,top-center,0.81,EV_urban_image_04_o3,TRUE
+urban_image_04,urban_image_04_o4,road,1,bottom-center,0.82,EV_urban_image_04_o4,TRUE
+urban_image_04,urban_image_04_o5,sidewalk,1,bottom-left,0.95,EV_urban_image_04_o5,TRUE
+urban_image_05,urban_image_05_o1,road,1,center,0.83,EV_urban_image_05_o1,TRUE
+urban_image_05,urban_image_05_o2,car,5,center,0.9,EV_urban_image_05_o2,TRUE
+urban_image_05,urban_image_05_o3,building,5,top-left,0.91,EV_urban_image_05_o3,TRUE
+urban_image_05,urban_image_05_o4,tree,4,center,0.96,EV_urban_image_05_o4,TRUE
+urban_image_06,urban_image_06_o1,road,1,center,0.82,EV_urban_image_06_o1,TRUE
+urban_image_06,urban_image_06_o2,car,1,bottom-right,0.83,EV_urban_image_06_o2,TRUE
+urban_image_06,urban_image_06_o3,building,3,center-right,0.84,EV_urban_image_06_o3,TRUE
+urban_image_06,urban_image_06_o4,tree,2,center-left,0.92,EV_urban_image_06_o4,TRUE
+urban_image_06,urban_image_06_o5,pedestrian,2,center,0.88,EV_urban_image_06_o5,TRUE
+urban_image_07,urban_image_07_o1,motorcycle,2,bottom-left,0.94,EV_urban_image_07_o1,TRUE
+urban_image_07,urban_image_07_o2,car,1,top-left,0.86,EV_urban_image_07_o2,TRUE
+urban_image_07,urban_image_07_o3,road,1,bottom-center,0.83,EV_urban_image_07_o3,TRUE
+urban_image_07,urban_image_07_o4,traffic light,1,top-left,0.9,EV_urban_image_07_o4,TRUE
+urban_image_08,urban_image_08_o1,tree,2,top-center,0.96,EV_urban_image_08_o1,TRUE
+urban_image_08,urban_image_08_o2,potted plant,1,center,0.81,EV_urban_image_08_o2,TRUE
+urban_image_08,urban_image_08_o3,building,2,top-center,0.89,EV_urban_image_08_o3,TRUE
+urban_image_08,urban_image_08_o4,footpath,1,bottom-center,0.81,EV_urban_image_08_o4,TRUE
+urban_image_08,urban_image_08_o5,bench,1,bottom-left,0.95,EV_urban_image_08_o5,TRUE
+urban_image_09,urban_image_09_o1,building,2,top-right,0.84,EV_urban_image_09_o1,TRUE
+urban_image_09,urban_image_09_o2,car,1,center-right,0.93,EV_urban_image_09_o2,TRUE
+urban_image_09,urban_image_09_o3,tree,2,top-right,0.96,EV_urban_image_09_o3,TRUE
+urban_image_09,urban_image_09_o4,road,1,bottom-center,0.97,EV_urban_image_09_o4,TRUE
+urban_image_10,urban_image_10_o1,road,1,bottom-center,0.83,EV_urban_image_10_o1,TRUE
+urban_image_10,urban_image_10_o2,car,3,bottom-left,0.94,EV_urban_image_10_o2,TRUE
+urban_image_10,urban_image_10_o3,building,2,top-right,0.83,EV_urban_image_10_o3,TRUE
+urban_image_10,urban_image_10_o4,pedestrian,3,bottom-left,0.95,EV_urban_image_10_o4,TRUE
+urban_image_11,urban_image_11_o1,road,1,bottom-center,0.94,EV_urban_image_11_o1,TRUE
+urban_image_11,urban_image_11_o2,car,4,center-right,0.85,EV_urban_image_11_o2,TRUE
+urban_image_11,urban_image_11_o3,building,2,top-center,0.8,EV_urban_image_11_o3,TRUE
+urban_image_11,urban_image_11_o4,tree,1,bottom-left,0.86,EV_urban_image_11_o4,TRUE
+urban_image_12,urban_image_12_o1,bus,1,center-right,0.91,EV_urban_image_12_o1,TRUE
+urban_image_12,urban_image_12_o2,truck,1,bottom-right,0.86,EV_urban_image_12_o2,TRUE
+urban_image_12,urban_image_12_o3,car,1,center,0.83,EV_urban_image_12_o3,TRUE
+urban_image_12,urban_image_12_o4,road,1,bottom-center,0.82,EV_urban_image_12_o4,TRUE
+urban_image_12,urban_image_12_o5,traffic light,1,top-left,0.92,EV_urban_image_12_o5,TRUE
+urban_image_13,urban_image_13_o1,tree,4,bottom-left,0.9,EV_urban_image_13_o1,TRUE
+urban_image_13,urban_image_13_o2,building,2,top-center,0.83,EV_urban_image_13_o2,TRUE
+urban_image_13,urban_image_13_o3,bench,2,center-right,0.8,EV_urban_image_13_o3,TRUE
+urban_image_14,urban_image_14_o1,building,2,top-center,0.87,EV_urban_image_14_o1,TRUE
+urban_image_14,urban_image_14_o2,car,3,center-right,0.91,EV_urban_image_14_o2,TRUE
+urban_image_14,urban_image_14_o3,tree,1,center,0.89,EV_urban_image_14_o3,TRUE
+urban_image_14,urban_image_14_o4,road,1,bottom-center,0.87,EV_urban_image_14_o4,TRUE
+urban_image_14,urban_image_14_o5,sidewalk,1,bottom-left,0.83,EV_urban_image_14_o5,TRUE
+urban_image_15,urban_image_15_o1,road,1,bottom-center,0.9,EV_urban_image_15_o1,TRUE
+urban_image_15,urban_image_15_o2,car,3,bottom-left,0.89,EV_urban_image_15_o2,TRUE
+urban_image_15,urban_image_15_o3,building,1,top-right,0.85,EV_urban_image_15_o3,TRUE
+urban_image_15,urban_image_15_o4,tree,3,center-right,0.88,EV_urban_image_15_o4,TRUE
+urban_image_15,urban_image_15_o5,pedestrian,3,center,0.84,EV_urban_image_15_o5,TRUE
+urban_image_16,urban_image_16_o1,road,1,bottom-center,0.91,EV_urban_image_16_o1,TRUE
+urban_image_16,urban_image_16_o2,car,3,bottom-right,0.91,EV_urban_image_16_o2,TRUE
+urban_image_16,urban_image_16_o3,building,5,top-right,0.82,EV_urban_image_16_o3,TRUE
+urban_image_16,urban_image_16_o4,tree,1,center,0.84,EV_urban_image_16_o4,TRUE
+urban_image_16,urban_image_16_o5,pedestrian,1,bottom-left,0.8,EV_urban_image_16_o5,TRUE
+urban_image_17,urban_image_17_o1,truck,1,top-center,0.88,EV_urban_image_17_o1,TRUE
+urban_image_17,urban_image_17_o2,motorcycle,2,center-left,0.92,EV_urban_image_17_o2,TRUE
+urban_image_17,urban_image_17_o3,car,4,bottom-center,0.87,EV_urban_image_17_o3,TRUE
+urban_image_17,urban_image_17_o4,road,1,bottom-center,0.95,EV_urban_image_17_o4,TRUE
+urban_image_18,urban_image_18_o1,tree,5,center-left,0.83,EV_urban_image_18_o1,TRUE
+urban_image_18,urban_image_18_o2,potted plant,3,bottom-left,0.89,EV_urban_image_18_o2,TRUE
+urban_image_18,urban_image_18_o3,building,1,top-right,0.82,EV_urban_image_18_o3,TRUE
+urban_image_18,urban_image_18_o4,footpath,1,center,0.96,EV_urban_image_18_o4,TRUE
+urban_image_18,urban_image_18_o5,bench,1,center-right,0.94,EV_urban_image_18_o5,TRUE
+urban_image_19,urban_image_19_o1,building,4,top-left,0.93,EV_urban_image_19_o1,TRUE
+urban_image_19,urban_image_19_o2,car,4,bottom-center,0.84,EV_urban_image_19_o2,TRUE
+urban_image_19,urban_image_19_o3,tree,1,center,0.93,EV_urban_image_19_o3,TRUE
+urban_image_19,urban_image_19_o4,road,1,bottom-center,0.85,EV_urban_image_19_o4,TRUE
+urban_image_20,urban_image_20_o1,road,1,bottom-center,0.85,EV_urban_image_20_o1,TRUE
+urban_image_20,urban_image_20_o2,car,3,bottom-right,0.81,EV_urban_image_20_o2,TRUE
+urban_image_20,urban_image_20_o3,building,2,top-center,0.87,EV_urban_image_20_o3,TRUE
+urban_image_20,urban_image_20_o4,tree,1,center-left,0.81,EV_urban_image_20_o4,TRUE
+urban_image_20,urban_image_20_o5,pedestrian,3,bottom-right,0.89,EV_urban_image_20_o5,TRUE
+urban_image_21,urban_image_21_o1,road,1,bottom-center,0.84,EV_urban_image_21_o1,TRUE
+urban_image_21,urban_image_21_o2,car,4,bottom-left,0.95,EV_urban_image_21_o2,TRUE
+urban_image_21,urban_image_21_o3,building,5,top-left,0.95,EV_urban_image_21_o3,TRUE
+urban_image_21,urban_image_21_o4,tree,4,bottom-left,0.88,EV_urban_image_21_o4,TRUE
+urban_image_21,urban_image_21_o5,pedestrian,2,bottom-right,0.93,EV_urban_image_21_o5,TRUE
+urban_image_22,urban_image_22_o1,bus,1,bottom-right,0.93,EV_urban_image_22_o1,TRUE
+urban_image_22,urban_image_22_o2,truck,2,center-left,0.88,EV_urban_image_22_o2,TRUE
+urban_image_22,urban_image_22_o3,motorcycle,1,bottom-left,0.88,EV_urban_image_22_o3,TRUE
+urban_image_22,urban_image_22_o4,car,4,center-right,0.91,EV_urban_image_22_o4,TRUE
+urban_image_22,urban_image_22_o5,road,1,bottom-center,0.94,EV_urban_image_22_o5,TRUE
+urban_image_23,urban_image_23_o1,tree,6,bottom-right,0.8,EV_urban_image_23_o1,TRUE
+urban_image_23,urban_image_23_o2,potted plant,3,center,0.9,EV_urban_image_23_o2,TRUE
+urban_image_23,urban_image_23_o3,building,1,top-left,0.91,EV_urban_image_23_o3,TRUE
+urban_image_23,urban_image_23_o4,bench,1,bottom-left,0.81,EV_urban_image_23_o4,TRUE
+urban_image_24,urban_image_24_o1,building,4,top-center,0.84,EV_urban_image_24_o1,TRUE
+urban_image_24,urban_image_24_o2,car,3,center-right,0.93,EV_urban_image_24_o2,TRUE
+urban_image_24,urban_image_24_o3,tree,2,center,0.93,EV_urban_image_24_o3,TRUE
+urban_image_24,urban_image_24_o4,road,1,bottom-center,0.94,EV_urban_image_24_o4,TRUE
+urban_image_24,urban_image_24_o5,sidewalk,1,bottom-left,0.93,EV_urban_image_24_o5,TRUE
+urban_image_25,urban_image_25_o1,road,1,center,0.84,EV_urban_image_25_o1,TRUE
+urban_image_25,urban_image_25_o2,car,1,top-left,0.93,EV_urban_image_25_o2,TRUE
+urban_image_25,urban_image_25_o3,building,2,top-center,0.94,EV_urban_image_25_o3,TRUE
+urban_image_25,urban_image_25_o4,tree,4,top-right,0.84,EV_urban_image_25_o4,TRUE
+urban_image_25,urban_image_25_o5,pedestrian,3,center,0.82,EV_urban_image_25_o5,TRUE
